@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="208" viewBox="0 0 1200 208" role="img" aria-label="I build systems that have to work outside a notebook. Autonomous field robots, neuro-symbolic reasoning, real-time 3D simulation. Most of my work sits where machine learning meets hardware that can break. Everything below is measured from my own repositories, not claimed: 87,027 lines across 474 source files in 5 repositories, classified by static analysis.">
+<rect width="1200" height="208" rx="12" fill="#0D0A0A"/>
+<rect x="24" y="22" width="3" height="164" rx="1.5" fill="#E3C98C"/>
+<text x="52" y="56" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="19" fill="#F0EAE0">I build systems that have to work outside a notebook. Autonomous field robots,</text>
+<text x="52" y="82" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="19" fill="#F0EAE0">neuro-symbolic reasoning, real-time 3D simulation. Most of my work sits where machine</text>
+<text x="52" y="108" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="19" fill="#F0EAE0">learning meets hardware that can break.</text>
+<line x1="52" y1="140" x2="1172" y2="140" stroke="#3A2C2A"/>
+<text x="52" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#C3B8AD">Everything below is measured from my own repositories, not claimed <tspan fill="#9A8D82">—</tspan> <tspan fill="#E3C98C">87,027 lines</tspan> across <tspan fill="#E3C98C">474 source files</tspan> in <tspan fill="#E3C98C">5 repositories</tspan>, classified by static analysis.</text>
+<text x="52" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#9A8D82">GitHub renders README images statically, so the charts below cycle rather than respond to hover.</text>
+<rect x=".5" y=".5" width="1199" height="207" rx="12" fill="none" stroke="#4A3936"/></svg>

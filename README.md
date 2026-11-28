@@ -10,15 +10,13 @@
 
 <br/>
 
-I build systems that have to work outside a notebook. Autonomous field robots, neuro-symbolic
-reasoning, real-time 3D simulation. Most of my work sits where machine learning meets hardware
-that can break.
+<div align="center">
 
-Everything below is measured from my own repositories, not claimed — **87,027 lines** across
-**474 source files** in **5 repositories**, classified by static analysis.
+<img src="assets/intro.svg" alt="I build systems that have to work outside a notebook. Autonomous field robots, neuro-symbolic reasoning, real-time 3D simulation. Most of my work sits where machine learning meets hardware that can break. Everything below is measured from my own repositories, not claimed: 87,027 lines across 474 source files in 5 repositories, classified by static analysis." width="100%"/>
 
-GitHub renders README images statically, so the charts here cycle rather than respond to hover.
-**[The same charts, interactive →](https://gearheadghoul.github.io/GearHeadGhoul/analytics/)**
+</div>
+
+<div align="center"><sub><b><a href="https://gearheadghoul.github.io/GearHeadGhoul/analytics/">The same charts, interactive &rarr;</a></b></sub></div>
 
 <br/>
 
@@ -59,7 +57,11 @@ DOI —
 
 <br/><br/>
 
-**Activity**
+<div align="center">
+
+<img src="assets/label-activity.svg" alt="Activity" width="100%"/>
+
+</div>
 
 <div align="center">
 
@@ -72,7 +74,11 @@ DOI —
 
 <br/><br/>
 
-**Contact**
+<div align="center">
+
+<img src="assets/label-contact.svg" alt="Contact" width="100%"/>
+
+</div>
 
 <!-- TODO: paste real URLs, delete what you do not want public. -->
 
