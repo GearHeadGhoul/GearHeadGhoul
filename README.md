@@ -80,16 +80,22 @@ DOI —
 
 </div>
 
-<!-- TODO: paste real URLs, delete what you do not want public. -->
+<!-- TODO: swap YOUR_* for real URLs, delete any badge you do not want public. -->
 
-<sub>
-<a href="mailto:YOUR_EMAIL">email</a> ·
-<a href="YOUR_LINKEDIN">linkedin</a> ·
-<a href="YOUR_SCHOLAR">scholar</a> ·
-<a href="YOUR_ORCID">orcid</a> ·
-<a href="https://devangkumarbharti.web.app">portfolio</a>
-</sub>
+<div align="center">
+
+[![Email](https://img.shields.io/badge/email-111820?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=0D1117)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/linkedin-111820?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=0D1117)](YOUR_LINKEDIN)
+[![Scholar](https://img.shields.io/badge/scholar-111820?style=for-the-badge&logo=googlescholar&logoColor=C084FC&labelColor=0D1117)](YOUR_SCHOLAR)
+[![ORCID](https://img.shields.io/badge/orcid-111820?style=for-the-badge&logo=orcid&logoColor=818CF8&labelColor=0D1117)](YOUR_ORCID)
+[![Portfolio](https://img.shields.io/badge/portfolio-111820?style=for-the-badge&logo=firefoxbrowser&logoColor=F472B6&labelColor=0D1117)](https://devangkumarbharti.web.app)
 
 <br/>
 
-<sub>B.Tech CSE, Bennett University · Greater Noida, India · open to research collaboration and internships</sub>
+<img src="assets/sigil.svg" alt="" width="100%"/>
+
+<br/>
+
+<sub>B.Tech CSE, Bennett University &middot; Greater Noida, India &middot; open to research collaboration and internships</sub>
+
+</div>
