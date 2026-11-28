@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="662" viewBox="0 0 1200 662" role="img" aria-label="Work: AvecAgro, Neuromorph-X, Pharmakon, student-performance-prediction, Salvatore, competition record">
+<rect width="1200" height="662" rx="12" fill="#0D0A0A"/>
+<text x="28" y="46" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="26" fill="#F0EAE0">Work</text>
+<line x1="28" y1="62" x2="1172" y2="62" stroke="#3A2C2A"/>
+<rect x="24" y="86" width="373" height="298" rx="10" fill="#17100F" stroke="#3A2C2A"/>
+<rect x="24" y="86" width="3" height="298" rx="1.5" fill="#E3C98C"/>
+<text x="44" y="116" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="15" fill="#F0EAE0">AvecAgro</text>
+<rect x="44" y="125" width="144" height="17" rx="4" fill="#201716" stroke="#4A3936"/>
+<text x="52" y="137" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#E3C98C">precision agriculture</text>
+<rect x="194.1" y="125" width="65" height="17" rx="4" fill="#201716" stroke="#4A3936"/>
+<text x="202.1" y="137" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#E3C98C">deployed</text>
+<text x="44" y="160" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">Co-founder, project lead. Treats a field</text>
+<text x="44" y="175" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">plant-by-plant instead of all at once.</text>
+<text x="44" y="197" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">Drone infers crop stress from ordinary RGB imagery</text>
+<text x="44" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">— no thermal camera — then sprays only the</text>
+<text x="44" y="227" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">stressed patches. Ground rover pairs a camera with</text>
+<text x="44" y="242" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">soil and environmental sensors, flagging disease</text>
+<text x="44" y="257" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">before symptoms are visible.</text>
+<text x="44" y="279" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">Both vehicles built. Field trials conducted.</text>
+<rect x="413" y="86" width="373" height="298" rx="10" fill="#17100F" stroke="#3A2C2A"/>
+<rect x="413" y="86" width="3" height="298" rx="1.5" fill="#DB6F64"/>
+<text x="433" y="116" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="15" fill="#F0EAE0">Neuromorph-X</text>
+<rect x="433" y="125" width="101" height="17" rx="4" fill="#201716" stroke="#4A3936"/>
+<text x="441" y="137" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#DB6F64">neuro-symbolic</text>
+<rect x="540.4" y="125" width="65" height="17" rx="4" fill="#201716" stroke="#4A3936"/>
+<text x="548.4" y="137" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#DB6F64">research</text>
+<text x="433" y="160" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">Trait-based reasoning and synthetic memory in a</text>
+<text x="433" y="175" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">multi-model pipeline.</text>
+<text x="433" y="197" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">Backed by the Springer chapter below.</text>
+<rect x="802" y="86" width="373" height="298" rx="10" fill="#17100F" stroke="#3A2C2A"/>
+<rect x="802" y="86" width="3" height="298" rx="1.5" fill="#C9A464"/>
+<text x="822" y="116" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="15" fill="#F0EAE0">Pharmakon</text>
+<rect x="822" y="125" width="156" height="17" rx="4" fill="#201716" stroke="#4A3936"/>
+<text x="830" y="137" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#C9A464">24,369 lines TypeScript</text>
+<text x="822" y="160" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">Write-up pending.</text>
+<rect x="24" y="400" width="373" height="236" rx="10" fill="#17100F" stroke="#3A2C2A"/>
+<rect x="24" y="400" width="3" height="236" rx="1.5" fill="#E3C98C"/>
+<text x="44" y="430" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="12.5" fill="#F0EAE0">student-performance-prediction</text>
+<rect x="44" y="439" width="71" height="17" rx="4" fill="#201716" stroke="#4A3936"/>
+<text x="52" y="451" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#E3C98C">modelling</text>
+<rect x="120.9" y="439" width="53" height="17" rx="4" fill="#201716" stroke="#4A3936"/>
+<text x="128.9" y="451" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#E3C98C">public</text>
+<text x="44" y="474" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">Exam score and placement prediction from six</text>
+<text x="44" y="489" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">academic indicators, with per-prediction</text>
+<text x="44" y="504" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">explanations.</text>
+<rect x="44" y="516" width="44" height="16" rx="3" fill="#201716"/>
+<text x="51" y="527" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#9A8D82">React</text>
+<rect x="93.5" y="516" width="75" height="16" rx="3" fill="#201716"/>
+<text x="100.5" y="527" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#9A8D82">TypeScript</text>
+<rect x="173.5" y="516" width="57" height="16" rx="3" fill="#201716"/>
+<text x="180.5" y="527" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#9A8D82">FastAPI</text>
+<rect x="235.2" y="516" width="87" height="16" rx="3" fill="#201716"/>
+<text x="242.2" y="527" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#9A8D82">scikit-learn</text>
+<rect x="413" y="400" width="373" height="236" rx="10" fill="#17100F" stroke="#3A2C2A"/>
+<rect x="413" y="400" width="3" height="236" rx="1.5" fill="#DB6F64"/>
+<text x="433" y="430" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="15" fill="#F0EAE0">Salvatore</text>
+<text x="433" y="456" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">Write-up pending.</text>
+<rect x="802" y="400" width="373" height="236" rx="10" fill="#17100F" stroke="#3A2C2A"/>
+<rect x="802" y="400" width="3" height="236" rx="1.5" fill="#C9A464"/>
+<text x="822" y="430" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="15" fill="#F0EAE0">Competition record</text>
+<text x="822" y="456" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">Also entered Smart India Hackathon, HackIndia,</text>
+<text x="822" y="471" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C3B8AD">Hackaccino.</text>
+<text x="822" y="493" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#F0EAE0">CodeSlayer 2025</text>
+<text x="1155" y="493" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C9A464" text-anchor="end">IoT Master</text>
+<text x="822" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#F0EAE0">Project Showcase</text>
+<text x="1155" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C9A464" text-anchor="end">1st place</text>
+<text x="822" y="527" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#F0EAE0">Inferium 4.0</text>
+<text x="1155" y="527" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#C9A464" text-anchor="end">Winner</text>
+<rect x=".5" y=".5" width="1199" height="661" rx="12" fill="none" stroke="#4A3936"/></svg>
