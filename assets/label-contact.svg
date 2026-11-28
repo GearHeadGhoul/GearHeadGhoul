@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="62" viewBox="0 0 1200 62" role="img" aria-label="Contact">
-<rect width="1200" height="62" rx="10" fill="#0D0A0A"/>
-<text x="28" y="34" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="24" fill="#F0EAE0">Contact</text>
-<line x1="28" y1="48" x2="1172" y2="48" stroke="#3A2C2A"/>
-<rect x="28" y="47" width="54" height="2" fill="#E3C98C"/>
+<rect width="1200" height="62" rx="10" fill="#0D1117"/>
+<text x="28" y="34" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="24" fill="#E6EDF3">Contact</text>
+<line x1="28" y1="48" x2="1172" y2="48" stroke="#24383F"/>
+<rect x="28" y="47" width="54" height="2" fill="#34D399"/>
 </svg>

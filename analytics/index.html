@@ -13,21 +13,21 @@
    Everything on the page derives from them.
    ============================================================ */
 :root{
-  --bg:        #0D0A0A;
-  --surface:   #17100F;
-  --raise:     #201716;
-  --line:      #3A2C2A;
-  --line-2:    #4A3936;
-  --text:      #F0EAE0;
-  --muted:     #C3B8AD;
-  --dim:       #9A8D82;
+  --bg:        #0D1117;
+  --surface:   #111820;
+  --raise:     #161B22;
+  --line:      #24383F;
+  --line-2:    #2A4A4A;
+  --text:      #E6EDF3;
+  --muted:     #A8B3BE;
+  --dim:       #7D8B98;
 
-  --c1: #E3C98C;   /* gold-lit  */
-  --c2: #DB6F64;   /* blood-lit */
-  --c3: #C9A464;   /* gold      */
-  --c4: #B6ABA0;   /* bone-2    */
-  --c5: #B05048;   /* blood     */
-  --c6: #9A8D82;   /* bone-3    */
+  --c1: #34D399;   /* gold-lit  */
+  --c2: #22D3EE;   /* blood-lit */
+  --c3: #C084FC;   /* gold      */
+  --c4: #A8B3BE;   /* bone-2    */
+  --c5: #F472B6;   /* blood     */
+  --c6: #FB7185;   /* bone-3    */
 }
 
 *{box-sizing:border-box}
@@ -80,7 +80,7 @@ svg{display:block;max-width:100%;overflow:visible}
 
 .rail{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
 @media(max-width:860px){.rail{grid-template-columns:repeat(2,1fr)}}
-.stat{border:1px solid var(--line);border-radius:10px;padding:16px 14px;background:#140E0D;
+.stat{border:1px solid var(--line);border-radius:10px;padding:16px 14px;background:#0F1419;
   transition:border-color .18s,transform .18s;cursor:default}
 .stat:hover{border-color:var(--c1);transform:translateY(-2px)}
 .stat .n{font-family:Fraunces,Georgia,serif;font-size:32px;font-weight:600;line-height:1}
