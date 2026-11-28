@@ -14,7 +14,11 @@ I build systems that have to work outside a notebook. Autonomous field robots, n
 reasoning, real-time 3D simulation. Most of my work sits where machine learning meets hardware
 that can break.
 
-Everything below is measured from my own repositories, not claimed.
+Everything below is measured from my own repositories, not claimed — **87,027 lines** across
+**474 source files** in **5 repositories**, classified by static analysis.
+
+GitHub renders README images statically, so the charts here cycle rather than respond to hover.
+**[The same charts, interactive →](https://gearheadghoul.github.io/GearHeadGhoul/analytics/)**
 
 <br/>
 

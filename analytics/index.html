@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Devang Kumar Bharti — repository analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   PALETTE — swap these six lines to match the portfolio.
+   Everything on the page derives from them.
+   ============================================================ */
+:root{
+  --bg:        #0D0A0A;
+  --surface:   #17100F;
+  --raise:     #201716;
+  --line:      #3A2C2A;
+  --line-2:    #4A3936;
+  --text:      #F0EAE0;
+  --muted:     #C3B8AD;
+  --dim:       #9A8D82;
+
+  --c1: #E3C98C;   /* gold-lit  */
+  --c2: #DB6F64;   /* blood-lit */
+  --c3: #C9A464;   /* gold      */
+  --c4: #B6ABA0;   /* bone-2    */
+  --c5: #B05048;   /* blood     */
+  --c6: #9A8D82;   /* bone-3    */
+}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:15px/1.6 Archivo,ui-sans-serif,system-ui,-apple-system,sans-serif}
+.wrap{max-width:1160px;margin:0 auto;padding:40px 24px 90px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+header{margin-bottom:38px}
+h1{font-family:Fraunces,Georgia,"Times New Roman",serif;font-size:34px;font-weight:600;margin:0 0 6px;letter-spacing:-.4px}
+.sub{color:var(--muted);font-size:13.5px}
+.sub b{color:var(--c1)}
+
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:24px 26px 28px;margin-bottom:22px}
+.phead{display:flex;justify-content:space-between;align-items:baseline;
+  border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:22px}
+.ptitle{font-size:11px;letter-spacing:3px;color:var(--c2);
+  font-family:ui-monospace,Menlo,monospace;text-transform:uppercase}
+.pmeta{font-size:11px;color:var(--dim);font-family:ui-monospace,Menlo,monospace}
+
+.grid2{display:grid;grid-template-columns:400px 1fr;gap:34px;align-items:center}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}}
+
+svg{display:block;max-width:100%;overflow:visible}
+.hit{cursor:pointer}
+.ring{fill:none;stroke:var(--line)}
+.spoke{stroke:var(--line);opacity:.6}
+.axlabel{font-size:10.5px;fill:var(--muted);font-family:ui-monospace,Menlo,monospace}
+.poly{transition:opacity .2s}
+
+.bar-track{fill:var(--raise)}
+.bar{transition:opacity .15s}
+.bar-row:hover .bar{opacity:.75}
+.bar-label{font-size:11.5px;fill:var(--text);font-family:ui-monospace,Menlo,monospace}
+.bar-val{font-size:11.5px;font-family:ui-monospace,Menlo,monospace}
+
+.node{transition:r .18s, fill-opacity .18s}
+.node:hover{fill-opacity:1}
+.nlabel{font-size:9.5px;fill:var(--muted);font-family:ui-monospace,Menlo,monospace;
+  pointer-events:none}
+
+#tip{position:fixed;pointer-events:none;opacity:0;transition:opacity .12s;
+  background:var(--raise);border:1px solid var(--c1);border-radius:8px;padding:9px 12px;
+  font-family:ui-monospace,Menlo,monospace;font-size:11.5px;line-height:1.65;
+  box-shadow:0 10px 32px #000a;z-index:99;white-space:nowrap}
+#tip .t{color:var(--c1);font-weight:600;display:block;margin-bottom:3px}
+#tip .r{color:var(--muted)}
+#tip .r b{color:var(--text);font-weight:600}
+
+.rail{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+@media(max-width:860px){.rail{grid-template-columns:repeat(2,1fr)}}
+.stat{border:1px solid var(--line);border-radius:10px;padding:16px 14px;background:#140E0D;
+  transition:border-color .18s,transform .18s;cursor:default}
+.stat:hover{border-color:var(--c1);transform:translateY(-2px)}
+.stat .n{font-family:Fraunces,Georgia,serif;font-size:32px;font-weight:600;line-height:1}
+.stat .l{font-size:10px;color:var(--muted);margin-top:8px;letter-spacing:.8px;
+  font-family:ui-monospace,Menlo,monospace;text-transform:uppercase}
+.stat .d{font-size:10px;color:var(--dim);margin-top:5px;font-family:ui-monospace,Menlo,monospace}
+
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px;font-size:11px;
+  color:var(--muted);font-family:ui-monospace,Menlo,monospace}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.foot{color:var(--dim);font-size:11px;font-family:ui-monospace,Menlo,monospace;margin-top:16px}
+</style>
+</head>
+<body>
+<div id="tip"></div>
+<div class="wrap">
+
+<header>
+  <h1>Repository analytics</h1>
+  <div class="sub mono">Static analysis of <b>5 repositories</b> · <b>87,027 lines</b> · <b>474 source files</b> · measured 2026-11-29 · hover anything</div>
+</header>
+
+<!-- METRICS -->
+<div class="panel">
+  <div class="phead"><span class="ptitle">Verified output</span><span class="pmeta">as of 2026-11</span></div>
+  <div class="rail" id="rail"></div>
+</div>
+
+<!-- DOMAIN + LANGUAGE -->
+<div class="panel">
+  <div class="phead"><span class="ptitle">Domain footprint &amp; language distribution</span>
+    <span class="pmeta">classified by import, call and path signature</span></div>
+  <div class="grid2">
+    <div><svg id="radar" viewBox="0 0 400 400" aria-label="Domain footprint radar"></svg></div>
+    <div><svg id="bars" viewBox="0 0 640 300" aria-label="Language distribution"></svg></div>
+  </div>
+  <div class="legend" id="barlegend"></div>
+  <div class="foot">158 files matched a domain signature. Excludes vendored dependencies, build output and dataset files.</div>
+</div>
+
+<!-- CONSTELLATION -->
+<div class="panel">
+  <div class="phead"><span class="ptitle">Dependency constellation</span>
+    <span class="pmeta">node size = projects importing it</span></div>
+  <svg id="stack" viewBox="0 0 1100 420" aria-label="Dependency constellation"></svg>
+  <div class="foot">23 packages across both repositories, grouped by subsystem.</div>
+</div>
+
+<script>
+const SVGNS="http://www.w3.org/2000/svg";
+const C=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const el=(t,a={})=>{const e=document.createElementNS(SVGNS,t);
+  for(const k in a)e.setAttribute(k,a[k]);return e;};
+
+/* ---------- tooltip ---------- */
+const tip=document.getElementById('tip');
+function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;moveTip(e);}
+function moveTip(e){
+  const r=tip.getBoundingClientRect();
+  let x=e.clientX+16,y=e.clientY+16;
+  if(x+r.width>innerWidth-12)x=e.clientX-r.width-16;
+  if(y+r.height>innerHeight-12)y=e.clientY-r.height-16;
+  tip.style.left=x+'px';tip.style.top=y+'px';
+}
+function hideTip(){tip.style.opacity=0;}
+function bind(node,html){
+  node.classList.add('hit');
+  node.addEventListener('mouseenter',e=>showTip(e,html));
+  node.addEventListener('mousemove',moveTip);
+  node.addEventListener('mouseleave',hideTip);
+}
+
+/* ---------- data ---------- */
+const METRICS=[
+  {n:'02', l:'Peer-reviewed papers', d:'IEEE ICCIRT · Springer', c:'--c1',
+   tip:'<span class="t">Published research</span><span class="r">First author on <b>1 of 2</b><br/>ICCIRT 2024 · Springer</span>'},
+  {n:'02', l:'Vehicles in the field', d:'drone + ground rover', c:'--c2',
+   tip:'<span class="t">AvecAgro hardware</span><span class="r">Aerial unit: RGB stress inference + targeted spray<br/>Ground rover: camera + soil/environmental array</span>'},
+  {n:'12', l:'Models in the stack', d:'vision · sensing · routing', c:'--c1',
+   tip:'<span class="t">Model count</span><span class="r">Reported for the AvecAgro pipeline</span>'},
+  {n:'25', l:'Trained artifacts', d:'15 .pth · 10 .pkl', c:'--c3',
+   tip:'<span class="t">Serialized weights</span><span class="r"><b>15</b> .pth · <b>10</b> .pkl<br/>counted in the repository tree</span>'},
+  {n:'114',l:'Crops in dataset', d:'finalized Nov 2026', c:'--c2',
+   tip:'<span class="t">Crop corpus</span><span class="r">Final at <b>114</b> crops</span>'},
+  {n:'03', l:'Competitions won', d:'of 6 entered', c:'--c6',
+   tip:'<span class="t">Competition record</span><span class="r">CodeSlayer 2025 — IoT Master<br/>Project Showcase — 1st place<br/>Inferium 4.0 — Winner</span>'}
+];
+
+const DOMAINS=[
+  {k:'Frontend / UI',  pct:35.9, lines:40950, files:180},
+  {k:'CV / ML',        pct:21.5, lines:24516, files:85},
+  {k:'IoT / Robotics', pct:15.5, lines:17698, files:43},
+  {k:'Data pipelines', pct:15.5, lines:17676, files:66},
+  {k:'3D / Simulation',pct:6.9,  lines:7884,  files:11},
+  {k:'Backend / APIs', pct:4.6,  lines:5215,  files:31}
+];
+
+const LANGS=[
+  {k:'TypeScript', lines:35277, c:'--c1', repo:{avecagro:8129, pharmakon:24369, 'student-performance':2779, monkuu:0, 'for-little-one':0}},
+  {k:'CSS',        lines:20808, c:'--c2', repo:{avecagro:9331, pharmakon:11228, 'student-performance':59, monkuu:71, 'for-little-one':119}},
+  {k:'JavaScript', lines:18337, c:'--c3', repo:{avecagro:15643,pharmakon:2660,  'student-performance':0, monkuu:34, 'for-little-one':0}},
+  {k:'Python',     lines:11391, c:'--c4', repo:{avecagro:9363, pharmakon:0,     'student-performance':2028, monkuu:0, 'for-little-one':0}},
+  {k:'HTML',       lines:695,   c:'--c5', repo:{avecagro:542,  pharmakon:48,    'student-performance':21, monkuu:26, 'for-little-one':58}},
+  {k:'PowerShell', lines:280,   c:'--c6', repo:{avecagro:280,  pharmakon:0,     'student-performance':0, monkuu:0, 'for-little-one':0}},
+  {k:'Jupyter',    lines:239,   c:'--c4', repo:{avecagro:0,    pharmakon:0,     'student-performance':239, monkuu:0, 'for-little-one':0}}
+];
+const LTOT=LANGS.reduce((s,l)=>s+l.lines,0);
+
+const CLUSTERS=[
+  {name:'RUNTIME / API', c:'--c2', cx:150, cy:230, pkgs:[['express',7],['cors',7],['mongoose',3],['dotenv',3],['socket.io',2],['mongodb',1]]},
+  {name:'INTERFACE',     c:'--c3', cx:425, cy:200, pkgs:[['react',6],['react-dom',6],['typescript',5],['tailwindcss',5],['postcss',4],['autoprefixer',4],['react-router-dom',3],['vite',2]]},
+  {name:'MOTION',        c:'--c5', cx:672, cy:286, pkgs:[['animejs',3],['gsap',2],['framer-motion',2]]},
+  {name:'3D / WEBGL',    c:'--c4', cx:842, cy:182, pkgs:[['three',2],['@react-three/fiber',2],['@react-three/drei',2]]},
+  {name:'WEB3',          c:'--c6', cx:1000,cy:278, pkgs:[['ethers',2],['viem',2],['wagmi',2]]}
+];
+
+const fmt=n=>n.toLocaleString();
+
+/* ---------- metrics rail ---------- */
+const rail=document.getElementById('rail');
+METRICS.forEach(m=>{
+  const d=document.createElement('div');
+  d.className='stat';
+  d.innerHTML=`<div class="n" style="color:${C(m.c)}">${m.n}</div>
+               <div class="l">${m.l}</div><div class="d">${m.d}</div>`;
+  d.addEventListener('mouseenter',e=>showTip(e,m.tip));
+  d.addEventListener('mousemove',moveTip);
+  d.addEventListener('mouseleave',hideTip);
+  rail.appendChild(d);
+});
+
+/* ---------- radar ---------- */
+(function(){
+  const svg=document.getElementById('radar');
+  const cx=200,cy=190,R=120,N=DOMAINS.length,MAX=38;
+  const ang=i=>-Math.PI/2 + i*2*Math.PI/N;
+  const pt=(i,r)=>[cx+r*Math.cos(ang(i)), cy+r*Math.sin(ang(i))];
+
+  [0.25,0.5,0.75,1].forEach(f=>{
+    const p=DOMAINS.map((_,i)=>pt(i,R*f).map(v=>v.toFixed(1)).join(',')).join(' ');
+    svg.appendChild(el('polygon',{points:p,class:'ring'}));
+  });
+  DOMAINS.forEach((_,i)=>{
+    const [x,y]=pt(i,R);
+    svg.appendChild(el('line',{x1:cx,y1:cy,x2:x.toFixed(1),y2:y.toFixed(1),class:'spoke'}));
+  });
+
+  const pts=DOMAINS.map((d,i)=>pt(i,R*d.pct/MAX));
+  const poly=el('polygon',{points:pts.map(p=>p.map(v=>v.toFixed(1)).join(',')).join(' '),
+    fill:C('--c1'),'fill-opacity':'.20',stroke:C('--c1'),'stroke-width':'2',class:'poly'});
+  svg.appendChild(poly);
+
+  DOMAINS.forEach((d,i)=>{
+    const [x,y]=pts[i];
+    const dot=el('circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:5,fill:C('--c1')});
+    bind(dot,`<span class="t">${d.k}</span><span class="r">
+      <b>${d.pct}%</b> of classified lines<br/>
+      <b>${fmt(d.lines)}</b> lines · <b>${d.files}</b> files</span>`);
+    dot.addEventListener('mouseenter',()=>poly.setAttribute('fill-opacity','.36'));
+    dot.addEventListener('mouseleave',()=>poly.setAttribute('fill-opacity','.20'));
+    svg.appendChild(dot);
+
+    const [lx,ly]=pt(i,R+34);
+    const t=el('text',{x:lx.toFixed(1),y:(ly+4).toFixed(1),class:'axlabel',
+      'text-anchor': Math.abs(lx-cx)<14?'middle':(lx>cx?'start':'end')});
+    t.textContent=`${d.k} ${d.pct}%`;
+    svg.appendChild(t);
+  });
+})();
+
+/* ---------- language bars ---------- */
+(function(){
+  const svg=document.getElementById('bars'), x0=112, w=400, h=15, gap=46;
+  const max=LANGS[0].lines;
+  const legend=document.getElementById('barlegend');
+
+  LANGS.forEach((l,i)=>{
+    const y=18+i*gap, pct=100*l.lines/LTOT;
+    const g=el('g',{class:'bar-row'});
+
+    const lab=el('text',{x:0,y:y+12,class:'bar-label'}); lab.textContent=l.k;
+    g.appendChild(lab);
+    g.appendChild(el('rect',{x:x0,y:y,width:w,height:h,rx:3,class:'bar-track'}));
+
+    const bw=Math.max(3,w*l.lines/max);
+    const bar=el('rect',{x:x0,y:y,width:0,height:h,rx:3,fill:C(l.c),class:'bar'});
+    g.appendChild(bar);
+    requestAnimationFrame(()=>{bar.style.transition='width 1s cubic-bezier(.2,.8,.2,1)';
+      bar.setAttribute('width',bw.toFixed(1));});
+
+    const v=el('text',{x:x0+w+14,y:y+12,class:'bar-val',fill:C(l.c)});
+    v.textContent=pct.toFixed(1)+'%';
+    g.appendChild(v);
+    const n=el('text',{x:x0+w+76,y:y+12,class:'bar-val',fill:C('--dim')});
+    n.textContent=fmt(l.lines);
+    g.appendChild(n);
+
+    const parts=Object.entries(l.repo).filter(([,v])=>v>0)
+      .map(([k,v])=>`${k} <b>${fmt(v)}</b>`).join('<br/>');
+    bind(g,`<span class="t">${l.k}</span><span class="r">
+      <b>${fmt(l.lines)}</b> lines · <b>${pct.toFixed(1)}%</b> of corpus<br/>
+      <span style="opacity:.6">— by repository —</span><br/>${parts}</span>`);
+    svg.appendChild(g);
+  });
+
+  legend.innerHTML = LANGS.map(l=>
+    `<span><i style="background:${C(l.c)}"></i>${l.k}</span>`).join('')
+    + `<span style="color:var(--dim)">total ${fmt(LTOT)} lines</span>`;
+})();
+
+/* ---------- constellation ---------- */
+(function(){
+  const svg=document.getElementById('stack');
+  const hubs=CLUSTERS.map(c=>[c.cx,c.cy]);
+  for(let i=0;i<hubs.length-1;i++){
+    const [x1,y1]=hubs[i],[x2,y2]=hubs[i+1];
+    svg.appendChild(el('path',{d:`M${x1} ${y1} Q${(x1+x2)/2} ${(y1+y2)/2-46} ${x2} ${y2}`,
+      fill:'none',stroke:C('--line')}));
+  }
+
+  CLUSTERS.forEach((cl,ci)=>{
+    const col=C(cl.c), n=cl.pkgs.length, R=58+n*5.4;
+    svg.appendChild(el('circle',{cx:cl.cx,cy:cl.cy,r:R+24,fill:'none',
+      stroke:col,'stroke-opacity':'.10'}));
+
+    const pts=cl.pkgs.map((p,i)=>{
+      const a=-Math.PI/2 + i*2*Math.PI/n + (ci%2?0.42:0);
+      return [cl.cx+R*Math.cos(a), cl.cy+R*Math.sin(a)*0.78, p[0], p[1]];
+    });
+
+    pts.forEach(([x,y])=>svg.appendChild(el('line',{x1:cl.cx,y1:cl.cy,
+      x2:x.toFixed(1),y2:y.toFixed(1),stroke:col,'stroke-opacity':'.26'})));
+
+    const hub=el('circle',{cx:cl.cx,cy:cl.cy,r:5,fill:col});
+    bind(hub,`<span class="t">${cl.name}</span><span class="r"><b>${n}</b> packages</span>`);
+    svg.appendChild(hub);
+
+    const ht=el('text',{x:cl.cx,y:cl.cy-R-30,'text-anchor':'middle',
+      class:'nlabel',fill:col}); ht.textContent=cl.name;
+    svg.appendChild(ht);
+
+    pts.forEach(([x,y,pkg,cnt])=>{
+      const r=4+cnt*1.4;
+      const c=el('circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:r.toFixed(1),
+        fill:col,'fill-opacity':'.8',class:'node'});
+      bind(c,`<span class="t">${pkg}</span><span class="r">
+        imported by <b>${cnt}</b> ${cnt===1?'project':'projects'}<br/>${cl.name.toLowerCase()}</span>`);
+      c.addEventListener('mouseenter',()=>c.setAttribute('r',(r+3).toFixed(1)));
+      c.addEventListener('mouseleave',()=>c.setAttribute('r',r.toFixed(1)));
+      svg.appendChild(c);
+
+      const right=x>=cl.cx;
+      const t=el('text',{x:(x+(right?r+7:-(r+7))).toFixed(1),y:(y+3.4).toFixed(1),
+        class:'nlabel','text-anchor':right?'start':'end'});
+      t.textContent=pkg;
+      svg.appendChild(t);
+    });
+  });
+})();
+</script>
+</body>
+</html>
