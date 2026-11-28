@@ -123,12 +123,8 @@ Also entered Smart India Hackathon, HackIndia, Hackaccino.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GearHeadGhoul&bg_color=05080b&color=cbd5e1&line=4ade80&point=2dd4bf&area_color=2dd4bf&area=true&hide_border=true&custom_title=Contribution%20signal" alt="Contribution graph" width="100%"/>
-
-<br/>
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=GearHeadGhoul&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=05080b&title_color=2dd4bf&icon_color=4ade80&text_color=cbd5e1&ring_color=4ade80&hide_title=true"/>
-<img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=GearHeadGhoul&hide_border=true&background=05080b&stroke=17373d&ring=4ade80&fire=2dd4bf&currStreakLabel=2dd4bf&sideLabels=cbd5e1&dates=475569"/>
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=GearHeadGhoul&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D0A0A&title_color=D9B678&icon_color=C8564C&text_color=F0EAE0&ring_color=D9B678&hide_title=true"/>
+<img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=GearHeadGhoul&hide_border=true&background=0D0A0A&stroke=2C2120&ring=D9B678&fire=C8564C&currStreakLabel=D9B678&sideLabels=F0EAE0&dates=7E736A"/>
 
 </div>
 
